@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "dgSpecHash": "yazTDJxYFBY=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\dino\\source\\repos\\testcleanarc\\src\\LF.GKM.DSL.History.Application.WebApi\\LF.GKM.DSL.History.Application.WebApi.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\dino\\.nuget\\packages\\microsoft.aspnetcore.openapi\\9.0.11\\microsoft.aspnetcore.openapi.9.0.11.nupkg.sha512",
+    "C:\\Users\\dino\\.nuget\\packages\\microsoft.openapi\\1.6.17\\microsoft.openapi.1.6.17.nupkg.sha512"
+  ],
+  "logs": []
+}

@@ -1,0 +1,17 @@
+C:\Users\dino\source\repos\testcleanarc\src\LF.GKM.DSL.History.Infrastructure\bin\Debug\net9.0\LF.GKM.DSL.History.Infrastructure.deps.json
+C:\Users\dino\source\repos\testcleanarc\src\LF.GKM.DSL.History.Infrastructure\bin\Debug\net9.0\LF.GKM.DSL.History.Infrastructure.dll
+C:\Users\dino\source\repos\testcleanarc\src\LF.GKM.DSL.History.Infrastructure\bin\Debug\net9.0\LF.GKM.DSL.History.Infrastructure.pdb
+C:\Users\dino\source\repos\testcleanarc\src\LF.GKM.DSL.History.Infrastructure\bin\Debug\net9.0\LF.GKM.DSL.History.Application.dll
+C:\Users\dino\source\repos\testcleanarc\src\LF.GKM.DSL.History.Infrastructure\bin\Debug\net9.0\LF.GKM.DSL.History.Domain.dll
+C:\Users\dino\source\repos\testcleanarc\src\LF.GKM.DSL.History.Infrastructure\bin\Debug\net9.0\LF.GKM.DSL.History.Application.pdb
+C:\Users\dino\source\repos\testcleanarc\src\LF.GKM.DSL.History.Infrastructure\bin\Debug\net9.0\LF.GKM.DSL.History.Domain.pdb
+C:\Users\dino\source\repos\testcleanarc\src\LF.GKM.DSL.History.Infrastructure\obj\Debug\net9.0\LF.GKM.DSL.History.Infrastructure.csproj.AssemblyReference.cache
+C:\Users\dino\source\repos\testcleanarc\src\LF.GKM.DSL.History.Infrastructure\obj\Debug\net9.0\LF.GKM.DSL.History.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\dino\source\repos\testcleanarc\src\LF.GKM.DSL.History.Infrastructure\obj\Debug\net9.0\LF.GKM.DSL.History.Infrastructure.AssemblyInfoInputs.cache
+C:\Users\dino\source\repos\testcleanarc\src\LF.GKM.DSL.History.Infrastructure\obj\Debug\net9.0\LF.GKM.DSL.History.Infrastructure.AssemblyInfo.cs
+C:\Users\dino\source\repos\testcleanarc\src\LF.GKM.DSL.History.Infrastructure\obj\Debug\net9.0\LF.GKM.DSL.History.Infrastructure.csproj.CoreCompileInputs.cache
+C:\Users\dino\source\repos\testcleanarc\src\LF.GKM.DSL.History.Infrastructure\obj\Debug\net9.0\LF.GKM.D.1C3293FC.Up2Date
+C:\Users\dino\source\repos\testcleanarc\src\LF.GKM.DSL.History.Infrastructure\obj\Debug\net9.0\LF.GKM.DSL.History.Infrastructure.dll
+C:\Users\dino\source\repos\testcleanarc\src\LF.GKM.DSL.History.Infrastructure\obj\Debug\net9.0\refint\LF.GKM.DSL.History.Infrastructure.dll
+C:\Users\dino\source\repos\testcleanarc\src\LF.GKM.DSL.History.Infrastructure\obj\Debug\net9.0\LF.GKM.DSL.History.Infrastructure.pdb
+C:\Users\dino\source\repos\testcleanarc\src\LF.GKM.DSL.History.Infrastructure\obj\Debug\net9.0\ref\LF.GKM.DSL.History.Infrastructure.dll

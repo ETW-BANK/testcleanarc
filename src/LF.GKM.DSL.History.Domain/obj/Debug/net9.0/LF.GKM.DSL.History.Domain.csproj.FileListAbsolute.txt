@@ -1,0 +1,11 @@
+C:\Users\dino\source\repos\testcleanarc\src\LF.GKM.DSL.History.Domain\bin\Debug\net9.0\LF.GKM.DSL.History.Domain.deps.json
+C:\Users\dino\source\repos\testcleanarc\src\LF.GKM.DSL.History.Domain\bin\Debug\net9.0\LF.GKM.DSL.History.Domain.dll
+C:\Users\dino\source\repos\testcleanarc\src\LF.GKM.DSL.History.Domain\bin\Debug\net9.0\LF.GKM.DSL.History.Domain.pdb
+C:\Users\dino\source\repos\testcleanarc\src\LF.GKM.DSL.History.Domain\obj\Debug\net9.0\LF.GKM.DSL.History.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\dino\source\repos\testcleanarc\src\LF.GKM.DSL.History.Domain\obj\Debug\net9.0\LF.GKM.DSL.History.Domain.AssemblyInfoInputs.cache
+C:\Users\dino\source\repos\testcleanarc\src\LF.GKM.DSL.History.Domain\obj\Debug\net9.0\LF.GKM.DSL.History.Domain.AssemblyInfo.cs
+C:\Users\dino\source\repos\testcleanarc\src\LF.GKM.DSL.History.Domain\obj\Debug\net9.0\LF.GKM.DSL.History.Domain.csproj.CoreCompileInputs.cache
+C:\Users\dino\source\repos\testcleanarc\src\LF.GKM.DSL.History.Domain\obj\Debug\net9.0\LF.GKM.DSL.History.Domain.dll
+C:\Users\dino\source\repos\testcleanarc\src\LF.GKM.DSL.History.Domain\obj\Debug\net9.0\refint\LF.GKM.DSL.History.Domain.dll
+C:\Users\dino\source\repos\testcleanarc\src\LF.GKM.DSL.History.Domain\obj\Debug\net9.0\LF.GKM.DSL.History.Domain.pdb
+C:\Users\dino\source\repos\testcleanarc\src\LF.GKM.DSL.History.Domain\obj\Debug\net9.0\ref\LF.GKM.DSL.History.Domain.dll

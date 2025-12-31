@@ -1,0 +1,15 @@
+C:\Users\dino\source\repos\testcleanarc\src\LF.GKM.DSL.History.Application\bin\Debug\net9.0\LF.GKM.DSL.History.Application.deps.json
+C:\Users\dino\source\repos\testcleanarc\src\LF.GKM.DSL.History.Application\bin\Debug\net9.0\LF.GKM.DSL.History.Application.dll
+C:\Users\dino\source\repos\testcleanarc\src\LF.GKM.DSL.History.Application\bin\Debug\net9.0\LF.GKM.DSL.History.Application.pdb
+C:\Users\dino\source\repos\testcleanarc\src\LF.GKM.DSL.History.Application\bin\Debug\net9.0\LF.GKM.DSL.History.Domain.dll
+C:\Users\dino\source\repos\testcleanarc\src\LF.GKM.DSL.History.Application\bin\Debug\net9.0\LF.GKM.DSL.History.Domain.pdb
+C:\Users\dino\source\repos\testcleanarc\src\LF.GKM.DSL.History.Application\obj\Debug\net9.0\LF.GKM.DSL.History.Application.csproj.AssemblyReference.cache
+C:\Users\dino\source\repos\testcleanarc\src\LF.GKM.DSL.History.Application\obj\Debug\net9.0\LF.GKM.DSL.History.Application.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\dino\source\repos\testcleanarc\src\LF.GKM.DSL.History.Application\obj\Debug\net9.0\LF.GKM.DSL.History.Application.AssemblyInfoInputs.cache
+C:\Users\dino\source\repos\testcleanarc\src\LF.GKM.DSL.History.Application\obj\Debug\net9.0\LF.GKM.DSL.History.Application.AssemblyInfo.cs
+C:\Users\dino\source\repos\testcleanarc\src\LF.GKM.DSL.History.Application\obj\Debug\net9.0\LF.GKM.DSL.History.Application.csproj.CoreCompileInputs.cache
+C:\Users\dino\source\repos\testcleanarc\src\LF.GKM.DSL.History.Application\obj\Debug\net9.0\LF.GKM.D.640A26D7.Up2Date
+C:\Users\dino\source\repos\testcleanarc\src\LF.GKM.DSL.History.Application\obj\Debug\net9.0\LF.GKM.DSL.History.Application.dll
+C:\Users\dino\source\repos\testcleanarc\src\LF.GKM.DSL.History.Application\obj\Debug\net9.0\refint\LF.GKM.DSL.History.Application.dll
+C:\Users\dino\source\repos\testcleanarc\src\LF.GKM.DSL.History.Application\obj\Debug\net9.0\LF.GKM.DSL.History.Application.pdb
+C:\Users\dino\source\repos\testcleanarc\src\LF.GKM.DSL.History.Application\obj\Debug\net9.0\ref\LF.GKM.DSL.History.Application.dll
